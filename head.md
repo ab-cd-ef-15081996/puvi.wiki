@@ -39,10 +39,10 @@ body {
 <img src="D:\lo.jpg" width="200" height="70">
 
 <div class="topnav">
-  <a class="active" href="https://www.wabco-atpace.com">Queue</a>
+  <a >Queue</a>
  
-  <div class="topnav">
-  <a href="http://wdesxsd/otrs/index.pl">OTRS</a>
+ 
+  <a >OTRS</a>
 
 </div>
 
